@@ -16,6 +16,6 @@ Designed for minimalist, this app offers a clean and simple digital clock screen
 • Professionals who want a clean time display on their desk setup.
 • Anyone who appreciates basic minimalist software design.
 
-Experience time in its simplest form. Download GIMCH Screen Saver today.
-Google Play Store
-Apple App Store ( To be Updated ... )
+# Experience time in its simplest form. Download GIMCH Screen Saver today.
+# Google Play Store
+# Apple App Store ( To be Updated ... )
